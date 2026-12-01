@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "E:/React-Project/React-Crypto-Dashboard",
+  "configFile": null,
+  "mode": "development",
+  "pid": 12516,
+  "startTime": "win32:639313568771405580",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
